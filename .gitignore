@@ -1,0 +1,10 @@
+node_modules/
+.playwright-cli/
+output/
+source-prompts.json
+source-workbook.json
+Pracownia_promptow.html
+Pracownia_promptow_ikona.ico
+Kody_ChatGPT_Biblioteka_Promptow.xlsx
+*.zip
+.DS_Store
