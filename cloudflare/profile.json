@@ -1,0 +1,15 @@
+{
+  "files": [
+    "index.html",
+    "app.js",
+    "prompts.json",
+    "styles.css",
+    "sw.js",
+    "manifest.webmanifest",
+    "pracownia.webmanifest",
+    "icons"
+  ],
+  "check": "npm run check",
+  "title": "pracownia-promptow",
+  "domain": "pracownia-promptow.zetmar.com.pl"
+}
